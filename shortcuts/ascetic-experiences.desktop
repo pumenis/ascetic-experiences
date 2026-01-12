@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Ascetic Experiences
+Comment=Ascetic Experiences Reader And Translation App
+Keywords=;
+Exec=gowebgtkit -config /usr/share/treadlate/eleos.toml -path /translate/contents/ascetic-experiences
+Icon=ascetic-experiences
+Terminal=false
+Type=Application
+Categories=education;
+StartupNotify=true
+Path=
+
+
